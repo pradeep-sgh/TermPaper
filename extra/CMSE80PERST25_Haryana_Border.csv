@@ -1,0 +1,4 @@
+schedule_id,survey_year,sector,nss_region,district,stratum,group,sub_stratum,fod_sub_region,fsu_serial_no,second_stage_stratum_no,sample_hhld_no,erstwhile_person_serial_no,gender,age,type_of_residence,present_place_of_residence,current_enrolment_level,any_expenditure_incurred,total_education_expenditure,school_education_expenditure,school_expenditure_nonreporting_code,private_coaching_expenditure,private_coaching_nonreporting_code,boarding_lodging_expenditure,boarding_lodging_nonreporting_code,household_majority_funding,mult
+CMS-E,2025,1,61,8,8,2,1,613,86125,1,2,1,1,13,3,2,9,1,122500.0,122500.0,1.0,,3.0,,3.0,1.0,118767
+CMS-E,2025,1,61,8,8,2,1,613,86125,3,2,1,1,12,1,2,8,1,165000.0,115000.0,1.0,,3.0,50000.0,1.0,1.0,254500
+CMS-E,2025,1,61,15,15,2,1,614,86257,1,4,1,2,16,1,2,12,1,300000.0,250000.0,1.0,,3.0,50000.0,1.0,1.0,237500
